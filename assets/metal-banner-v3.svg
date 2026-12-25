@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Waldo Fusiman</title>
+  <desc id="desc">Banner oscuro de estilo metalero con el nombre Waldo Fusiman.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090a0d"/>
+      <stop offset="0.55" stop-color="#191a20"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/>
+      <stop offset="0.48" stop-color="#aeb2bb"/>
+      <stop offset="1" stop-color="#686c75"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b070b"/>
+      <stop offset="0.5" stop-color="#e32630"/>
+      <stop offset="1" stop-color="#65080d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <path d="M0 40 270 0 175 25 390 0 235 40 0 88Z" fill="#760d14" opacity=".55"/>
+  <path d="m1200 220-270 80 82-31-230 31 168-53 250-77Z" fill="#8f1119" opacity=".55"/>
+  <path d="M0 232 360 192 0 270Z" fill="#c21d27" opacity=".34"/>
+  <path d="m1200 45-360 45 360-80Z" fill="#c21d27" opacity=".3"/>
+  <path d="M120 149h260m340 0h260" stroke="url(#red)" stroke-width="2"/>
+  <path d="M165 159h215m340 0h215" stroke="#858994" stroke-width="1" opacity=".45"/>
+  <path d="M600 35 614 89 600 78 586 89Z" fill="#c81e28"/>
+  <path d="m600 265-14-54 14 11 14-11Z" fill="#c81e28"/>
+  <text x="600" y="164" text-anchor="middle" fill="url(#steel)" font-family="Impact, 'Arial Black', sans-serif" font-size="72" font-weight="900" letter-spacing="7">WALDO FUSIMAN</text>
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="none" stroke="#555861" stroke-width="2"/>
+</svg>
