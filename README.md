@@ -1,5 +1,7 @@
 # Waldo Fusiman 👋
 
+![Banner metalero con referencias a Pantera, Slayer y Megadeth](assets/metal-banner.svg)
+
 Desarrollador de software con foco en Java y backend. Me interesa crear soluciones robustas, escalables y fáciles de mantener.
 
 ## 🚀 Tecnologías
