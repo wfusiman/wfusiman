@@ -1,6 +1,5 @@
-# Waldo Fusiman 👋
 
-![Banner de estética metalera con emblemas abstractos originales](assets/metal-banner-v2.svg)
+![Banner metalero con el nombre Waldo Fusiman](assets/metal-banner-v3.svg)
 
 Desarrollador de software con foco en Java y backend. Me interesa crear soluciones robustas, escalables y fáciles de mantener.
 
