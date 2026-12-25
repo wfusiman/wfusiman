@@ -25,7 +25,7 @@ Desarrollador de software con foco en Java y backend. Me interesa crear solucion
 ## 📊 GitHub
 
 <a href="https://github.com/wfusiman">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wfusiman&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wfusiman&show_icons=true&theme=tokyonight" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wfusiman&layout=compact&theme=tokyonight" />
 </a>
 
